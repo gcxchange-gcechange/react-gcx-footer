@@ -13,7 +13,7 @@
 		"@haibun/out-review": "^1.40.8",
 		"@haibun/out-xunit": "^1.40.8",
 		"@haibun/storage-fs": "^1.40.8",
-		"@haibun/web-accessibility-axe": "^1.40.6",
+		"@haibun/web-accessibility-axe": "^1.73.0",
 		"@haibun/web-playwright": "^1.40.8"
 	}
 }
